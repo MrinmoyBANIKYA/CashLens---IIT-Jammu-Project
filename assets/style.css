@@ -1,0 +1,151 @@
+/* ─────────────────────────────────────────────────────────────────────────────
+   CashLens – Custom Streamlit CSS
+   Injected via st.markdown(f"<style>{css}</style>", unsafe_allow_html=True)
+───────────────────────────────────────────────────────────────────────────── */
+
+/* Import Inter font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* Global font override */
+html, body, [class*="css"] {
+    font-family: 'Inter', sans-serif !important;
+}
+
+/* Widen the main content area */
+.block-container {
+    max-width: 1280px !important;
+    padding: 1.5rem 2rem !important;
+}
+
+/* Hide default Streamlit footer and top-right menu */
+#MainMenu { visibility: hidden; }
+footer    { visibility: hidden; }
+header    { visibility: hidden; }
+
+/* ── KPI Metric Cards ─────────────────────────────────────────────────────── */
+.cl-metric-card {
+    background: #FFFFFF;
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+    padding: 20px 22px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    transition: border-color 0.2s, box-shadow 0.2s;
+    margin-bottom: 4px;
+}
+.cl-metric-card:hover {
+    border-color: #C7D2FE;
+    box-shadow: 0 4px 12px rgba(79,70,229,0.10);
+}
+.cl-metric-label {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #6B7280;
+    margin-bottom: 8px;
+}
+.cl-metric-value {
+    font-size: 30px;
+    font-weight: 800;
+    color: #111827;
+    line-height: 1.1;
+}
+.cl-metric-sub {
+    font-size: 11px;
+    color: #9CA3AF;
+    margin-top: 6px;
+}
+
+/* ── Risk Badges ──────────────────────────────────────────────────────────── */
+.risk-badge {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    color: #fff;
+}
+.risk-low      { background: #10B981; }
+.risk-medium   { background: #FBBF24; color: #1F2937; }
+.risk-high     { background: #F97316; }
+.risk-critical { background: #EF4444; }
+
+/* ── Streamlit Dataframe overrides ────────────────────────────────────────── */
+.stDataFrame table {
+    font-size: 12px !important;
+    border-collapse: collapse;
+}
+.stDataFrame thead th {
+    background: #F9FAFB !important;
+    font-weight: 700 !important;
+    font-size: 11px !important;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #374151 !important;
+    border-bottom: 2px solid #E5E7EB !important;
+}
+.stDataFrame tbody tr:hover td {
+    background: #EEF2FF !important;
+}
+.stDataFrame tbody td {
+    border-bottom: 1px solid #F3F4F6 !important;
+    padding: 8px 12px !important;
+}
+
+/* ── Sidebar ──────────────────────────────────────────────────────────────── */
+[data-testid="stSidebar"] {
+    background: #1E1B4B !important;
+}
+[data-testid="stSidebar"] * {
+    color: #C7D2FE !important;
+}
+[data-testid="stSidebar"] .stButton > button {
+    background: #4F46E5 !important;
+    color: #fff !important;
+    border: none !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+    width: 100%;
+}
+[data-testid="stSidebar"] .stButton > button:hover {
+    background: #4338CA !important;
+}
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: #FFFFFF !important;
+}
+
+/* ── Tabs ─────────────────────────────────────────────────────────────────── */
+[data-testid="stTab"] {
+    font-weight: 600;
+    font-size: 13px;
+}
+
+/* ── Info / Success / Warning boxes ──────────────────────────────────────── */
+.stAlert {
+    border-radius: 8px !important;
+    font-size: 13px !important;
+}
+
+/* ── Forms ────────────────────────────────────────────────────────────────── */
+[data-testid="stForm"] {
+    background: #FFFFFF;
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+    padding: 24px !important;
+}
+
+/* ── Primary button style ─────────────────────────────────────────────────── */
+.stButton > button[kind="primary"] {
+    background: #4F46E5 !important;
+    color: #fff !important;
+    border: none !important;
+    border-radius: 8px !important;
+    font-weight: 700 !important;
+}
+.stButton > button:hover {
+    opacity: 0.88;
+    transform: translateY(-1px);
+    transition: all 0.15s ease;
+}
